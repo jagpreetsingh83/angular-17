@@ -10,7 +10,7 @@ import 'zone.js';
   `,
 })
 export class App {
-  name = 'Angular 17';
+  name = 'Angular 19';
 }
 
 bootstrapApplication(App);
