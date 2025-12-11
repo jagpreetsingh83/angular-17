@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, provideZoneChangeDetection } from '@angular/core';
 import { bootstrapApplication } from '@angular/platform-browser';
 import 'zone.js';
 
@@ -10,7 +10,7 @@ import 'zone.js';
   `,
 })
 export class App {
-  name = 'Angular 17';
+  name = 'Angular 19';
 }
 
-bootstrapApplication(App);
+bootstrapApplication(App, {providers: [provideZoneChangeDetection()]});
