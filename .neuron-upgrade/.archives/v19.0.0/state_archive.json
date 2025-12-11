@@ -1,0 +1,643 @@
+{
+  "version": "19.0.0",
+  "source_version": "18.0.0",
+  "upgrade_log": [
+    {
+      "timestamp": 1765479907.0234528,
+      "action": "transition_to_next_version",
+      "version": "19.0.0",
+      "from_version": "18.0.0",
+      "to_version": "19.0.0",
+      "version_index": 1,
+      "status": "success"
+    },
+    {
+      "timestamp": 1765479935.9736364,
+      "action": "run_dependency_analysis",
+      "version": "19.0.0",
+      "packages_analyzed": 13,
+      "skipped_packages": 0,
+      "status": "success"
+    },
+    {
+      "timestamp": 1765479956.1063051,
+      "action": "generate_current_version_playbook",
+      "version": "19.0.0",
+      "source_version": "18.0.0",
+      "package_upgrade_step_count": 13,
+      "command_count": 1,
+      "deprecation_count": 0,
+      "packages_count": 13,
+      "status": "success"
+    },
+    {
+      "timestamp": 1765479956.5481753,
+      "action": "prepare_package_upgrades",
+      "version": "19.0.0",
+      "node_modules_removed": true,
+      "lock_file_removed": true,
+      "status": "success"
+    },
+    {
+      "timestamp": 1765479956.5500834,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular-devkit/build-angular",
+      "command": "npm install @angular-devkit/build-angular@19.2.19 --force (batched)",
+      "success": null,
+      "optional": false,
+      "batched": true
+    },
+    {
+      "timestamp": 1765479956.6232297,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular-devkit/build-angular",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765479956.6234598,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular-devkit/build-angular",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765479956.6247442,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/animations",
+      "command": "npm install @angular/animations@19.2.17 --force (batched)",
+      "success": null,
+      "optional": false,
+      "batched": true
+    },
+    {
+      "timestamp": 1765479956.6416147,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/animations",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765479956.6420496,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/animations",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765479956.6433773,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/cli",
+      "command": "npm install @angular/cli@19.2.19 --force (batched)",
+      "success": null,
+      "optional": false,
+      "batched": true
+    },
+    {
+      "timestamp": 1765479956.6579347,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/cli",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765479956.658448,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/cli",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765479956.6600254,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/common",
+      "command": "npm install @angular/common@19.2.17 --force (batched)",
+      "success": null,
+      "optional": false,
+      "batched": true
+    },
+    {
+      "timestamp": 1765479956.6767704,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/common",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765479956.6769435,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/common",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765479956.6784773,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/compiler",
+      "command": "npm install @angular/compiler@19.2.17 --force (batched)",
+      "success": null,
+      "optional": false,
+      "batched": true
+    },
+    {
+      "timestamp": 1765479956.6947334,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/compiler",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765479956.6949327,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/compiler",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765479956.696178,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/compiler-cli",
+      "command": "npm install @angular/compiler-cli@19.2.17 --force (batched)",
+      "success": null,
+      "optional": false,
+      "batched": true
+    },
+    {
+      "timestamp": 1765479956.7148445,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/compiler-cli",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765479956.7151601,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/compiler-cli",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765479956.716526,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/core",
+      "command": "npm install @angular/core@19.2.17 --force (batched)",
+      "success": null,
+      "optional": false,
+      "batched": true
+    },
+    {
+      "timestamp": 1765479956.7530124,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/core",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765479956.7531502,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/core",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765479956.7543473,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/forms",
+      "command": "npm install @angular/forms@19.2.17 --force (batched)",
+      "success": null,
+      "optional": false,
+      "batched": true
+    },
+    {
+      "timestamp": 1765479956.758895,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/forms",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765479956.759182,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/forms",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765479956.7606192,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/platform-browser",
+      "command": "npm install @angular/platform-browser@19.2.17 --force (batched)",
+      "success": null,
+      "optional": false,
+      "batched": true
+    },
+    {
+      "timestamp": 1765479966.0366383,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/platform-browser",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765479966.0367932,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/platform-browser",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765479966.0385208,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@angular/router",
+      "command": "npm install @angular/router@19.2.17 --force (batched)",
+      "success": null,
+      "optional": false,
+      "batched": true
+    },
+    {
+      "timestamp": 1765479966.063534,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/router",
+      "fixes_generated": 0,
+      "success": true
+    },
+    {
+      "timestamp": 1765479966.0640168,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@angular/router",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765479966.0689814,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "@types/jasmine",
+      "command": "npm install @types/jasmine@5.1.13 --force (batched)",
+      "success": null,
+      "optional": false,
+      "batched": true
+    },
+    {
+      "timestamp": 1765479966.069198,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "@types/jasmine",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765479966.069538,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "@types/jasmine",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765479966.0733528,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "jasmine-core",
+      "command": "npm install jasmine-core@5.13.0 --force (batched)",
+      "success": null,
+      "optional": false,
+      "batched": true
+    },
+    {
+      "timestamp": 1765479966.073506,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "jasmine-core",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765479966.0737648,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "jasmine-core",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765479966.0771265,
+      "action": "execute_package_npm_install",
+      "version": "19.0.0",
+      "package": "zone.js",
+      "command": "npm install zone.js@0.15.1 --force (batched)",
+      "success": null,
+      "optional": false,
+      "batched": true
+    },
+    {
+      "timestamp": 1765479966.0772798,
+      "action": "generate_package_fixes",
+      "version": "19.0.0",
+      "package": "zone.js",
+      "fixes_generated": 0,
+      "success": true,
+      "skipped": true,
+      "reason": "no breaking changes"
+    },
+    {
+      "timestamp": 1765479966.0775793,
+      "action": "apply_package_fixes",
+      "version": "19.0.0",
+      "package": "zone.js",
+      "status": "completed"
+    },
+    {
+      "timestamp": 1765479973.3220384,
+      "action": "batch_package_install",
+      "version": "19.0.0",
+      "packages": [
+        "@angular-devkit/build-angular",
+        "@angular/animations",
+        "@angular/cli",
+        "@angular/common",
+        "@angular/compiler",
+        "@angular/compiler-cli",
+        "@angular/core",
+        "@angular/forms",
+        "@angular/platform-browser",
+        "@angular/router",
+        "@types/jasmine",
+        "jasmine-core",
+        "zone.js"
+      ],
+      "package_count": 13,
+      "command": "npm install @angular-devkit/build-angular@19.2.19 @angular/animations@19.2.17 @angular/cli@19.2.19 @angular/common@19.2.17 @angular/compiler@19.2.17 @angular/compiler-cli@19.2.17 @angular/core@19.2.17 @angular/forms@19.2.17 @angular/platform-browser@19.2.17 @angular/router@19.2.17 @types/jasmine@5.1.13 jasmine-core@5.13.0 zone.js@0.15.1 --force",
+      "success": true
+    },
+    {
+      "timestamp": 1765479973.9848254,
+      "action": "finalize_package_installs",
+      "version": "19.0.0",
+      "command": "npm install --force",
+      "success": true
+    },
+    {
+      "timestamp": 1765479977.539044,
+      "action": "check_build_after_packages",
+      "version": "19.0.0",
+      "status": "success",
+      "error_count": 0
+    },
+    {
+      "timestamp": 1765479977.5626087,
+      "action": "git_commit_before_ng_update",
+      "version": "19.0.0",
+      "command": "ng update @angular/cli@19.0.0 @angular/core@19.0.0"
+    },
+    {
+      "timestamp": 1765479983.4878378,
+      "action": "execute_command",
+      "version": "19.0.0",
+      "command": "ng update @angular/cli@19.0.0 @angular/core@19.0.0",
+      "success": true,
+      "output": "Using package manager: npm\nCollecting installed dependencies...\nFound 24 dependencies.\nFetching dependency metadata from registry...\n\u276f Cleaning node modules directory\n\u2714 Cleaning node modules directory\n\u276f Installing packages\n\u2714 Installing packages\n",
+      "error": null
+    },
+    {
+      "timestamp": 1765479986.1443257,
+      "action": "check_build_after_command",
+      "version": "19.0.0",
+      "status": "success",
+      "error_count": 0,
+      "command_index": 0,
+      "command": "ng update @angular/cli@19.0.0 @angular/core@19.0.0",
+      "output": null
+    },
+    {
+      "timestamp": 1765479986.1478972,
+      "action": "check_version_completion",
+      "version": "19.0.0",
+      "commands_completed": true,
+      "deprecations_completed": true,
+      "build_status": "success"
+    }
+  ],
+  "applied_fixes": [],
+  "dependency_warnings": [],
+  "analyzed_packages": [
+    {
+      "version": "19.0.0",
+      "source_version": "18.0.0",
+      "packages": [
+        {
+          "name": "@angular-devkit/build-angular",
+          "currentVersion": "18.2.21",
+          "targetVersion": "19.2.19",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/animations",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/platform-browser"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/cli",
+          "currentVersion": "18.2.21",
+          "targetVersion": "19.2.19",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/common",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/animations",
+            "@angular/forms",
+            "@angular/platform-browser",
+            "@angular/router"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/compiler",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/compiler-cli"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/compiler-cli",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root",
+            "@angular-devkit/build-angular"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/core",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/animations",
+            "@angular/common",
+            "@angular/forms",
+            "@angular/platform-browser",
+            "@angular/router"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/forms",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/platform-browser",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root",
+            "@angular/forms",
+            "@angular/router"
+          ],
+          "dependencyType": [
+            "root",
+            "peerDependency"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@angular/router",
+          "currentVersion": "18.2.14",
+          "targetVersion": "19.2.17",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": false,
+          "angularDependent": true
+        },
+        {
+          "name": "@types/jasmine",
+          "currentVersion": "4.6.5",
+          "targetVersion": "5.1.13",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "jasmine-core",
+          "currentVersion": "4.6.1",
+          "targetVersion": "5.13.0",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        },
+        {
+          "name": "zone.js",
+          "currentVersion": "0.14.10",
+          "targetVersion": "0.15.1",
+          "requiredBy": [
+            "root"
+          ],
+          "dependencyType": [
+            "root"
+          ],
+          "optional": true,
+          "angularDependent": false
+        }
+      ],
+      "total_count": 13
+    }
+  ]
+}
